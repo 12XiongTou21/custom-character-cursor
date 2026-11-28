@@ -4,7 +4,7 @@
 
 ## ✨ 特性
 
-- **38 套主题**：原神、鸣潮、动漫、怪物猎人、Minecraft 道具、系统风格等
+- **39 套主题**：原神、鸣潮、动漫、怪物猎人、Minecraft 道具、系统风格等
 - **按 IP 分文件夹**：`原神/` `鸣潮/` `动漫/` `MC光标/` ...
 - **右键即装**：角色文件夹内带 `Install.inf` / `Installer.inf`，右键 → 安装即可
 - **动画 + 静态**：多数为 `.ani` 动画指针，部分道具/系统主题为 `.cur` 静态指针
@@ -29,7 +29,7 @@
 
 <table><tr><td align="center" style="padding:10px;"><img src="./preview/动漫/千早爱音.png" width="72"/><br>千早爱音</td><td align="center" style="padding:10px;"><img src="./preview/动漫/祢豆子.png" width="72"/><br>祢豆子</td><td align="center" style="padding:10px;"><img src="./preview/动漫/芙莉莲.png" width="72"/><br>芙莉莲</td><td align="center" style="padding:10px;"><img src="./preview/动漫/芙莉莲-冬.png" width="72"/><br>芙莉莲-冬</td><td align="center" style="padding:10px;"><img src="./preview/动漫/葬送的芙莉莲.png" width="72"/><br>葬送的芙莉莲</td></tr></table>
 
-<table><tr><td align="center" style="padding:10px;"><img src="./preview/动漫/阿尼亚.png" width="72"/><br>阿尼亚</td></tr></table>
+<table><tr><td align="center" style="padding:10px;"><img src="./preview/动漫/阿尼亚.png" width="72"/><br>阿尼亚</td><td align="center" style="padding:10px;"><img src="./preview/动漫/乌萨奇.png" width="72"/><br>乌萨奇</td></tr></table>
 
 ### 怪物猎人 · Monster Hunter
 
