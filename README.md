@@ -45,7 +45,9 @@
 
 <table><tr><td align="center" style="padding:10px;"><img src="./preview/奶娃/奶娃.png" width="72"/><br>奶蛙指针</td></tr></table>
 
-> 本方案为静态 `.cur` 指针（15 种状态），双击文件夹内 `install.cmd` 安装，`restore.cmd` 恢复系统默认。
+<img src="./奶娃/总览.png" width="560" alt="奶蛙指针 17 状态总览"/>
+
+> 本方案为静态 `.cur` 指针（17 种状态，内嵌 32/48/64/128/256 五档分辨率）。右键 `右键安装.inf` → 安装，或双击 `双击安装.bat`；恢复默认在「鼠标属性 → 指针」方案改回 Windows 默认。
 
 ### 其他 · Others
 
