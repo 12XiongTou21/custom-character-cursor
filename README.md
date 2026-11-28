@@ -13,6 +13,8 @@
 
 ### 原神 · Genshin Impact
 
+<img src="./preview/原神/原神合集.png" width="720" alt="原神光标全状态合集"/>
+
 <table><tr><td align="center" style="padding:10px;"><img src="./preview/原神/流浪者.png" width="72"/><br>流浪者</td><td align="center" style="padding:10px;"><img src="./preview/原神/玛薇卡.png" width="72"/><br>玛薇卡</td><td align="center" style="padding:10px;"><img src="./preview/原神/芙宁娜2.0.png" width="72"/><br>芙宁娜2.0</td><td align="center" style="padding:10px;"><img src="./preview/原神/诺艾尔.png" width="72"/><br>诺艾尔</td><td align="center" style="padding:10px;"><img src="./preview/原神/阿蕾奇诺.png" width="72"/><br>阿蕾奇诺</td></tr></table>
 
 <table><tr><td align="center" style="padding:10px;"><img src="./preview/原神/阿蕾奇诺-变体.png" width="72"/><br>阿蕾奇诺-变体</td></tr></table>
@@ -39,9 +41,11 @@
 
 <table><tr><td align="center" style="padding:10px;"><img src="./preview/MC光标/钻石剑.png" width="72"/><br>钻石剑</td><td align="center" style="padding:10px;"><img src="./preview/MC光标/钻石矛.png" width="72"/><br>钻石矛</td><td align="center" style="padding:10px;"><img src="./preview/MC光标/铜剑.png" width="72"/><br>铜剑</td><td align="center" style="padding:10px;"><img src="./preview/MC光标/鳕鱼.png" width="72"/><br>鳕鱼</td><td align="center" style="padding:10px;"><img src="./preview/MC光标/龙炎骨血剑.png" width="72"/><br>龙炎骨血剑</td></tr></table>
 
-### 奶娃 · 布丁剑 · Pudding Sword
+### 奶娃 · 奶蛙指针
 
-<table><tr><td align="center" style="padding:10px;"><img src="./preview/奶娃/奶娃.png" width="72"/><br>奶娃（布丁剑）</td></tr></table>
+<table><tr><td align="center" style="padding:10px;"><img src="./preview/奶娃/奶娃.png" width="72"/><br>奶蛙指针</td></tr></table>
+
+> 本方案为静态 `.cur` 指针（15 种状态），双击文件夹内 `install.cmd` 安装，`restore.cmd` 恢复系统默认。
 
 ### 其他 · Others
 
@@ -57,4 +61,4 @@
 2. 右键 `Install.inf`（或 `Installer.inf`）→ **安装**
 3. `控制面板 → 鼠标 → 指针` 里选中对应方案
 
-> 预览图由主指针（Normal / Arrow / Pointer）首帧渲染，实际使用为动画指针。
+> 预览图由主指针（Normal / Arrow / Pointer）首帧渲染；多数方案为动画指针，部分道具、系统与奶蛙方案为静态指针。
